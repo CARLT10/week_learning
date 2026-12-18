@@ -1,0 +1,19 @@
+"""
+python -m venv myenv // helps to create a virtual env
+.\myenv\Scripts\Activate.ps1 to activate it
+
+
+alternative
+ctrl +shift + p
+“Python: Create Environment”
+“Venv”
+select latest python
+
+activate
+ctrl +shift + p
+Python: Select Interpreter”
+click .venv
+
+pip install ipykernel //to interactive 
+"""
+
