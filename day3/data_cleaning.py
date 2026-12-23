@@ -54,3 +54,40 @@ df_filled["Result"] = df_filled["Marks"].apply(
 )
 print("\nDataFrame with Result column:")
 print(df_filled)
+
+# 11. Check and remove duplicate rows
+print("\nDuplicate rows:")
+print(df_filled.duplicated().sum())
+df_unique = df_filled.drop_duplicates()
+print("DataFrame after removing duplicates:")
+print(df_unique)
+
+# 12. Rename a column
+print("\nDataFrame with renamed column:")
+print(df_filled.rename(columns={"Marks": "Score"}))
+
+# 13. Select rows and columns
+print("\nSelected rows and columns:")
+print(df_filled.loc[0:2, ["Name", "Age"]])
+
+# 14. Filter using multiple conditions
+print("\nStudents who are at least 22 with marks above 80:")
+print(df_filled[(df_filled["Age"] >= 22) & (df_filled["Marks"] > 80)])
+
+# 15. Describe numerical data
+print("\nNumerical summary:")
+print(df_filled.describe())
+
+# 16. Check column data types
+print("\nColumn data types:")
+print(df_filled.dtypes)
+
+# 17. Replace values
+print("\nReplaced Result values:")
+print(df_filled.replace({"Result": {"Pass": "Passed", "Fail": "Failed"}}))
+
+# 18. Count values in a column
+print("\nResult counts:")
+print(df_filled["Result"].value_counts())
+
+
